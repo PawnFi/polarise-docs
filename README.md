@@ -1,2 +1,2 @@
 # polarise-docs
-The documents of polarise
+The documents of polarise.
